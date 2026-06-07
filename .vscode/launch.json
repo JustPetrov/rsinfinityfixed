@@ -1,0 +1,93 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "request": "launch",
+      "name": "Client",
+      "presentation": {
+        "group": "Mod Development - RSInfinityBooster",
+        "order": 0
+      },
+      "projectName": "RSInfinityBooster",
+      "mainClass": "net.neoforged.devlaunch.Main",
+      "args": [
+        "@C:\\Users\\jaspe\\Documents\\MinecraftMods\\1.21.1\\RSInfinityBooster-1.21.1-neo\\RSInfinityBooster-1.21.1-neo\\build\\moddev\\clientRunProgramArgs.txt"
+      ],
+      "vmArgs": [
+        "@C:\\Users\\jaspe\\Documents\\MinecraftMods\\1.21.1\\RSInfinityBooster-1.21.1-neo\\RSInfinityBooster-1.21.1-neo\\build\\moddev\\clientRunVmArgs.txt",
+        "-Dfml.modFolders\u003drsinfinitybooster%%C:\\Users\\jaspe\\Documents\\MinecraftMods\\1.21.1\\RSInfinityBooster-1.21.1-neo\\RSInfinityBooster-1.21.1-neo\\bin\\main"
+      ],
+      "cwd": "${workspaceFolder}\\run",
+      "env": {},
+      "console": "internalConsole",
+      "shortenCommandLine": "none"
+    },
+    {
+      "type": "java",
+      "request": "launch",
+      "name": "Data",
+      "presentation": {
+        "group": "Mod Development - RSInfinityBooster",
+        "order": 1
+      },
+      "projectName": "RSInfinityBooster",
+      "mainClass": "net.neoforged.devlaunch.Main",
+      "args": [
+        "@C:\\Users\\jaspe\\Documents\\MinecraftMods\\1.21.1\\RSInfinityBooster-1.21.1-neo\\RSInfinityBooster-1.21.1-neo\\build\\moddev\\dataRunProgramArgs.txt"
+      ],
+      "vmArgs": [
+        "@C:\\Users\\jaspe\\Documents\\MinecraftMods\\1.21.1\\RSInfinityBooster-1.21.1-neo\\RSInfinityBooster-1.21.1-neo\\build\\moddev\\dataRunVmArgs.txt",
+        "-Dfml.modFolders\u003drsinfinitybooster%%C:\\Users\\jaspe\\Documents\\MinecraftMods\\1.21.1\\RSInfinityBooster-1.21.1-neo\\RSInfinityBooster-1.21.1-neo\\bin\\main"
+      ],
+      "cwd": "${workspaceFolder}\\run",
+      "env": {},
+      "console": "internalConsole",
+      "shortenCommandLine": "none"
+    },
+    {
+      "type": "java",
+      "request": "launch",
+      "name": "GameTestServer",
+      "presentation": {
+        "group": "Mod Development - RSInfinityBooster",
+        "order": 2
+      },
+      "projectName": "RSInfinityBooster",
+      "mainClass": "net.neoforged.devlaunch.Main",
+      "args": [
+        "@C:\\Users\\jaspe\\Documents\\MinecraftMods\\1.21.1\\RSInfinityBooster-1.21.1-neo\\RSInfinityBooster-1.21.1-neo\\build\\moddev\\gameTestServerRunProgramArgs.txt"
+      ],
+      "vmArgs": [
+        "@C:\\Users\\jaspe\\Documents\\MinecraftMods\\1.21.1\\RSInfinityBooster-1.21.1-neo\\RSInfinityBooster-1.21.1-neo\\build\\moddev\\gameTestServerRunVmArgs.txt",
+        "-Dfml.modFolders\u003drsinfinitybooster%%C:\\Users\\jaspe\\Documents\\MinecraftMods\\1.21.1\\RSInfinityBooster-1.21.1-neo\\RSInfinityBooster-1.21.1-neo\\bin\\main"
+      ],
+      "cwd": "${workspaceFolder}\\run",
+      "env": {},
+      "console": "internalConsole",
+      "shortenCommandLine": "none"
+    },
+    {
+      "type": "java",
+      "request": "launch",
+      "name": "Server",
+      "presentation": {
+        "group": "Mod Development - RSInfinityBooster",
+        "order": 3
+      },
+      "projectName": "RSInfinityBooster",
+      "mainClass": "net.neoforged.devlaunch.Main",
+      "args": [
+        "@C:\\Users\\jaspe\\Documents\\MinecraftMods\\1.21.1\\RSInfinityBooster-1.21.1-neo\\RSInfinityBooster-1.21.1-neo\\build\\moddev\\serverRunProgramArgs.txt"
+      ],
+      "vmArgs": [
+        "@C:\\Users\\jaspe\\Documents\\MinecraftMods\\1.21.1\\RSInfinityBooster-1.21.1-neo\\RSInfinityBooster-1.21.1-neo\\build\\moddev\\serverRunVmArgs.txt",
+        "-Dfml.modFolders\u003drsinfinitybooster%%C:\\Users\\jaspe\\Documents\\MinecraftMods\\1.21.1\\RSInfinityBooster-1.21.1-neo\\RSInfinityBooster-1.21.1-neo\\bin\\main"
+      ],
+      "cwd": "${workspaceFolder}\\run",
+      "env": {},
+      "console": "internalConsole",
+      "shortenCommandLine": "none"
+    }
+  ]
+}
